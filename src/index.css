@@ -1,0 +1,546 @@
+*{
+    box-sizing: border-box;
+}
+#navbar_container {
+  width: 100%;
+    height: 10px;
+}
+
+#loc_navbar {
+  color: black;
+  font-size: 16px;
+  padding: 10px;
+  text-align: center;
+}
+#loc_img{
+    width: 20px;
+    height: 20px;
+}
+#set_loc_btn{
+    color: white;
+    background-color: black;
+    font-size: 1.5vw;
+    border-radius: 10px;
+    position: relative;
+    left: 67%;
+    top: -35px;
+}
+#kfc_navbar{
+    width: 100%;
+    height: 90px;
+    position: relative;
+    top: 50px;
+   
+
+}
+#kfc_font_img{
+    position: absolute;
+    top: 18px;
+}
+#menu_para{
+    position: absolute;
+    left: 10%;
+    top: 1px;
+}
+#deals_para{
+    position: absolute;
+    left: 25%;
+    top: 1px;
+}
+.menu_deals_class{
+    font-size: 20px;
+}
+#signupimg{
+    position: absolute;
+    right: 20%;
+    top: 10px;
+}
+#signup_para{
+    position: absolute;
+    top: 1px;
+    right: 15%;
+}
+#start_order_container{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    position: relative;
+    top: 50px;
+}
+#order_heading{
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#order_btn{
+    font-size: .8rem;
+    line-height: 2.75rem;
+    font-family: var(--fontFamilyRegular);
+    font-style: normal;
+    font-weight: 500;
+    text-align: center;
+    color: white;
+    background-color: red;
+    border-radius: 20px;
+    position: absolute;
+    right: 30%;
+    top: 7px;
+}
+/* .menu-wrapper {
+  width: 90%;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+.menu-heading {
+  color: #d21404;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Grid like KFC */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+} */
+
+/* Card */
+/* .menu-card {
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.menu-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+} */
+
+
+
+
+
+
+#container{
+  background-color: rgba(211, 211, 211, 0.233);
+  width: 35vw;
+  height: 75vh;
+  position: absolute;
+  top: 55%;
+  left: 12.5%;
+  cursor: pointer;
+}
+#first_img{
+  width: 35vw;
+  height: 70vh;
+  position: relative;
+  top: 140px;
+  left: 170px;
+}
+#threed_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 24%;
+  top: 125%;
+}
+#gold_container{
+  background-color: rgba(128, 128, 128, 0.144);
+  width: 20vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 55%;
+  left: 49%;
+  cursor: pointer;
+}
+#second_img{
+  width: 20vw;
+  height: 30vh;
+}
+#fourth_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 25%;
+  top: 86%;
+}
+#box_meal_container{
+  background-color: rgba(128, 128, 128, 0.144);
+  width: 20vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 55%;
+  left: 70.5%;
+  cursor: pointer;
+}
+#threed_img{
+  width: 20vw;
+  height: 30vh;
+}
+#fifth_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 32%;
+  top: 87%;
+}
+ #variety_container{
+  background-color: rgba(128, 128, 128, 0.201);
+  width: 20vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 95%;
+  left: 49%;
+  cursor: pointer;
+} 
+#fourth_img{
+  width: 20vw;
+  height: 30vh;
+}
+#sixth_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 23%;
+  top: 88.5%;
+}
+#veg_container{
+  background-color: rgba(128, 128, 128, 0.167);
+  width: 20vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 95%;
+  left: 70.5%;
+  cursor: pointer;
+}
+#sixth_img{
+  width: 20vw;
+  height: 30vh;
+}
+#seventh_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 43%;
+  top: 88.5%;
+}
+#chicken_container{
+  background-color: rgba(128, 128, 128, 0.2);
+  width: 17vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 133%;
+  left: 12.5%;
+  cursor: pointer;
+}
+#seventh_img{
+  width: 17vw;
+  height: 30vh;
+}
+#chicken_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 16%;
+  top: 89%;
+}
+#burger_container{
+  background-color: rgba(128, 128, 128, 0.166);
+  width: 17vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 133%;
+  left: 30.75%;
+  cursor: pointer;
+}
+#earth_img{
+  width: 17vw;
+  height: 30vh;
+}
+#burger_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 32%;
+  top: 89%;
+}
+#snacks_container{
+  background-color: rgba(128, 128, 128, 0.178);
+  width: 20vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 133%;
+  left: 49%;
+  cursor: pointer;
+}
+#ninth_img{
+  width: 20vw;
+  height: 30vh;
+}
+#snacks_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 39%;
+  top: 89%;
+}
+#rice_container{
+  background-color: rgba(128, 128, 128, 0.179);
+  width: 20vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 133%;
+  left: 70.5%;
+  cursor: pointer;
+}
+#tenth_img{
+  width: 20vw;
+  height: 30vh;
+}
+#rice_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 31%;
+  top: 89%;
+}
+#dessert_container{
+  background-color: rgba(128, 128, 128, 0.179);
+  width: 17vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 171%;
+  left: 12.5%;
+  cursor: pointer;
+}
+#dessert_img{
+  width: 17vw;
+  height: 30vh;
+}
+#dessert_heading{
+  font-size: 20px;
+  font-weight: bolder;
+  position: absolute;
+  left: 31%;
+  top: 89%;
+}
+#big_container{
+  background-color: gray;
+  width: 40vw;
+  height: 35.5vh;
+  position: absolute;
+  top: 171%;
+  left: 40%;
+  cursor: pointer;
+}
+#big_img{
+  width: 59vw;
+  height: 35.5vh;
+  position: absolute;
+  left: 31%;
+  top: 171%;
+  cursor: pointer;
+}
+
+
+
+
+
+#free_container{
+  width: 20vw;
+  height: 60vh;
+  background-color: rgba(128, 128, 128, 0.108);
+  position: absolute;
+  left: 12.5%;
+  top: 228%;
+}
+#free_img{
+  width: 20vw;
+  height: 30vh;
+}
+#zinger_geading{
+  font-size: 20px;
+  position: absolute;
+  left: 11%;
+  top: 55%;
+  font-weight: bold;
+}
+#offer_heading{
+  font-size: 10px;
+  position: absolute;
+  left: 35%;
+  top: 67%;
+}
+#view_heading{
+  font-size: 11px;
+  position: absolute;
+  left: 40%;
+  top: 80%;
+  cursor: pointer;
+}
+#apply_button{
+  outline: none;
+  border: none;
+  background-color: black;
+  color: white;
+  padding: 15px;
+  border-radius: 40px;
+  position: absolute;
+  left: 35%;
+  top: 87%;
+  cursor: pointer;
+}
+#save_heading{
+  position: relative;
+  top: -315px;
+  width: 550px;
+}
+
+
+
+
+
+.footer {
+  background: black;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+#info_container{
+  width: 100vw;
+  height: 60vh;
+  background-color: black;
+  position: absolute;
+  top: 300%;
+  color: white;
+}
+#small_kfc_img{
+  width: 4vw;
+  position: absolute;
+  top: 22%;
+  left: 14%;
+  cursor: pointer;
+}
+#google_img{
+  width: 9vw;
+  position: absolute;
+  top: 22%;
+  left: 78%;
+  cursor: pointer;
+}
+#app_imf{
+  width: 9vw;
+  position: absolute;
+  top: 39%;
+  left: 78%;
+  cursor: pointer;
+}
+#secondloc_img{
+  width: 1vw;
+  position: absolute;
+  top: 24%;
+  left: 65%;
+  cursor: pointer;
+}
+#twitter_img{
+  width: 2.5vw;
+  position: absolute;
+  top: 85%;
+  left: 84%;
+  cursor: pointer;
+}
+#facebook_img{
+  width: 2.5vw;
+  position: absolute;
+  top: 85%;
+  left: 81%;
+  cursor: pointer;
+}
+#insta_img{
+  width: 2.5vw;
+  position: absolute;
+  top: 85%;
+  left: 78%;
+  cursor: pointer;
+}
+#legal_heading{
+  font-size: 15px;
+  position: absolute;
+  left: 25%;
+  top: 20%;
+}
+#legal_items{
+  font-size: 13px;
+  position: absolute;
+  left: 25%;
+  top: 25%;
+  justify-content: space-evenly;
+  cursor: pointer;
+}
+#kfcindia_heading{
+  font-size: 15px;
+  position: absolute;
+  left: 34%;
+  top: 20%;
+}
+#kfc_items{
+  font-size: 13px;
+  position: absolute;
+  left: 34%;
+  top: 25%;
+  justify-content: space-evenly;
+  cursor: pointer;
+}
+#kfc_food_heading{
+  font-size: 15px;
+  position: absolute;
+  left: 45%;
+  top: 20%;
+}
+#kfc_food_items{
+  font-size: 13px;
+  position: absolute;
+  left: 45%;
+  top: 25%;
+  justify-content: space-evenly;
+  cursor: pointer;
+}
+#suport_heading{
+  font-size: 15px;
+  position: absolute;
+  left: 55%;
+  top: 20%;
+}
+#suport_items{
+  font-size: 13px;
+  position: absolute;
+  left: 55%;
+  top: 25%;
+  justify-content: space-evenly;
+  cursor: pointer;
+}
+#find_heading{
+  font-size: 13px;
+  position: absolute;
+  left: 66.5%;
+  top: 25.5%;
+  cursor: pointer;
+}
+
+
+
